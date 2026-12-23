@@ -14,7 +14,7 @@ Are overlapping non-canonical ORFs (uoORF / intORF / doORF) translated different
 nf-core/riboseq, frame-resolved P-site counting, DESeq2 condition x frame interaction, with a shadow-window null. Full plan: [docs/PLAN.md](docs/PLAN.md)
 
 ## Status
-Week 0: repository setup.
+Week 1: pilot on 3 patients (LC001, LC033, LC034); data download in Galaxy.
 
 ## Repository layout
 - `data/raw` (not tracked), `data/metadata`, `config`, `workflow`, `scripts`, `notebooks`, `results`, `figures`, `docs`
